@@ -1,0 +1,20 @@
+{
+  "item.vehiclesmod.simple_car": "Simple Car",
+  "item.vehiclesmod.simple_car.desc": "A basic vehicle for getting around",
+  "item.vehiclesmod.sedan": "Sedan",
+  "item.vehiclesmod.sedan.desc": "A comfortable 4-door car",
+  "item.vehiclesmod.truck": "Truck",
+  "item.vehiclesmod.truck.desc": "Heavy duty vehicle with large storage",
+  "item.vehiclesmod.gasoline": "Gasoline Can",
+  "item.vehiclesmod.diesel": "Diesel Can",
+  "item.vehiclesmod.electric_charge": "Electric Battery",
+  "entity.vehiclesmod.simple_car": "Simple Car",
+  "entity.vehiclesmod.sedan": "Sedan",
+  "entity.vehiclesmod.truck": "Truck",
+  "key.categories.vehiclesmod": "Vehicles Mod",
+  "key.vehiclesmod.handbrake": "Handbrake",
+  "key.vehiclesmod.horn": "Horn",
+  "key.vehiclesmod.toggle_lights": "Toggle Lights",
+  "screen.vehiclesmod.vehicle_inventory": "Vehicle Inventory",
+  "screen.vehiclesmod.fuel": "Fuel: %d / %d"
+}

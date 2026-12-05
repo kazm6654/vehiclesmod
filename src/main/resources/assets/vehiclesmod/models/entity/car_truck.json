@@ -1,0 +1,153 @@
+{
+  "credit": "Made with Blockbench",
+  "texture_width": 128,
+  "texture_height": 128,
+  "visible_bounds_width": 6,
+  "visible_bounds_height": 4,
+  "visible_bounds_offset": [0, 1, 0],
+  "elements": [
+    {
+      "name": "body",
+      "from": [-11, 14, -22],
+      "to": [11, 28, 22],
+      "rotation": [0, 0, 0],
+      "faces": {
+        "north": {"uv": [0, 0], "texture": "#body"},
+        "east": {"uv": [0, 0], "texture": "#body"},
+        "south": {"uv": [0, 0], "texture": "#body"},
+        "west": {"uv": [0, 0], "texture": "#body"},
+        "up": {"uv": [0, 0], "texture": "#roof"},
+        "down": {"uv": [0, 0], "texture": "#body"}
+      }
+    },
+    {
+      "name": "cabin",
+      "from": [-8, 8, -12],
+      "to": [8, 14, 4],
+      "rotation": [0, 0, 0],
+      "faces": {
+        "north": {"uv": [0, 44], "texture": "#roof"},
+        "east": {"uv": [0, 44], "texture": "#roof"},
+        "south": {"uv": [0, 44], "texture": "#roof"},
+        "west": {"uv": [0, 44], "texture": "#roof"},
+        "up": {"uv": [0, 44], "texture": "#roof"},
+        "down": {"uv": [0, 44], "texture": "#roof"}
+      }
+    },
+    {
+      "name": "steering_wheel",
+      "from": [-1.5, 11, -5],
+      "to": [1.5, 14, -2],
+      "rotation": [0, 0, 0],
+      "faces": {
+        "north": {"uv": [56, 0], "texture": "#detail"},
+        "east": {"uv": [56, 0], "texture": "#detail"},
+        "south": {"uv": [56, 0], "texture": "#detail"},
+        "west": {"uv": [56, 0], "texture": "#detail"},
+        "up": {"uv": [56, 0], "texture": "#detail"},
+        "down": {"uv": [56, 0], "texture": "#detail"}
+      }
+    },
+    {
+      "name": "wheel_fl",
+      "from": [-12, 4, -18],
+      "to": [-8, 20, -14],
+      "rotation": [0, 0, 0],
+      "faces": {
+        "north": {"uv": [0, 64], "texture": "#wheel"},
+        "east": {"uv": [0, 64], "texture": "#wheel"},
+        "south": {"uv": [0, 64], "texture": "#wheel"},
+        "west": {"uv": [0, 64], "texture": "#wheel"},
+        "up": {"uv": [0, 64], "texture": "#wheel"},
+        "down": {"uv": [0, 64], "texture": "#wheel"}
+      }
+    },
+    {
+      "name": "wheel_fr",
+      "from": [8, 4, -18],
+      "to": [12, 20, -14],
+      "rotation": [0, 0, 0],
+      "faces": {
+        "north": {"uv": [16, 64], "texture": "#wheel"},
+        "east": {"uv": [16, 64], "texture": "#wheel"},
+        "south": {"uv": [16, 64], "texture": "#wheel"},
+        "west": {"uv": [16, 64], "texture": "#wheel"},
+        "up": {"uv": [16, 64], "texture": "#wheel"},
+        "down": {"uv": [16, 64], "texture": "#wheel"}
+      }
+    },
+    {
+      "name": "wheel_ml",
+      "from": [-12, 4, -2],
+      "to": [-8, 20, 2],
+      "rotation": [0, 0, 0],
+      "faces": {
+        "north": {"uv": [32, 64], "texture": "#wheel"},
+        "east": {"uv": [32, 64], "texture": "#wheel"},
+        "south": {"uv": [32, 64], "texture": "#wheel"},
+        "west": {"uv": [32, 64], "texture": "#wheel"},
+        "up": {"uv": [32, 64], "texture": "#wheel"},
+        "down": {"uv": [32, 64], "texture": "#wheel"}
+      }
+    },
+    {
+      "name": "wheel_mr",
+      "from": [8, 4, -2],
+      "to": [12, 20, 2],
+      "rotation": [0, 0, 0],
+      "faces": {
+        "north": {"uv": [48, 64], "texture": "#wheel"},
+        "east": {"uv": [48, 64], "texture": "#wheel"},
+        "south": {"uv": [48, 64], "texture": "#wheel"},
+        "west": {"uv": [48, 64], "texture": "#wheel"},
+        "up": {"uv": [48, 64], "texture": "#wheel"},
+        "down": {"uv": [48, 64], "texture": "#wheel"}
+      }
+    },
+    {
+      "name": "wheel_rl",
+      "from": [-12, 4, 14],
+      "to": [-8, 20, 18],
+      "rotation": [0, 0, 0],
+      "faces": {
+        "north": {"uv": [64, 64], "texture": "#wheel"},
+        "east": {"uv": [64, 64], "texture": "#wheel"},
+        "south": {"uv": [64, 64], "texture": "#wheel"},
+        "west": {"uv": [64, 64], "texture": "#wheel"},
+        "up": {"uv": [64, 64], "texture": "#wheel"},
+        "down": {"uv": [64, 64], "texture": "#wheel"}
+      }
+    },
+    {
+      "name": "wheel_rr",
+      "from": [8, 4, 14],
+      "to": [12, 20, 18],
+      "rotation": [0, 0, 0],
+      "faces": {
+        "north": {"uv": [80, 64], "texture": "#wheel"},
+        "east": {"uv": [80, 64], "texture": "#wheel"},
+        "south": {"uv": [80, 64], "texture": "#wheel"},
+        "west": {"uv": [80, 64], "texture": "#wheel"},
+        "up": {"uv": [80, 64], "texture": "#wheel"},
+        "down": {"uv": [80, 64], "texture": "#wheel"}
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [30, 225, 0],
+      "translation": [0, -2, 0],
+      "scale": 0.62
+    },
+    "ground": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 3, 0],
+      "scale": 0.5
+    },
+    "fixed": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 0, 0],
+      "scale": 0.5
+    }
+  }
+}

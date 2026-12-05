@@ -1,0 +1,20 @@
+{
+  "item.vehiclesmod.simple_car": "سيارة بسيطة",
+  "item.vehiclesmod.simple_car.desc": "مركبة أساسية للتنقل",
+  "item.vehiclesmod.sedan": "سيدان",
+  "item.vehiclesmod.sedan.desc": "سيارة مريحة بأربعة أبواب",
+  "item.vehiclesmod.truck": "شاحنة",
+  "item.vehiclesmod.truck.desc": "مركبة ثقيلة بمساحة تخزين كبيرة",
+  "item.vehiclesmod.gasoline": "قارورة بنزين",
+  "item.vehiclesmod.diesel": "قارورة ديزل",
+  "item.vehiclesmod.electric_charge": "بطارية كهربائية",
+  "entity.vehiclesmod.simple_car": "سيارة بسيطة",
+  "entity.vehiclesmod.sedan": "سيدان",
+  "entity.vehiclesmod.truck": "شاحنة",
+  "key.categories.vehiclesmod": "مود المركبات",
+  "key.vehiclesmod.handbrake": "فرامل يد",
+  "key.vehiclesmod.horn": "بوق",
+  "key.vehiclesmod.toggle_lights": "تبديل الأضواء",
+  "screen.vehiclesmod.vehicle_inventory": "مخزن المركبة",
+  "screen.vehiclesmod.fuel": "الوقود: %d / %d"
+}
